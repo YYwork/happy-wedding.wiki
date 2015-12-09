@@ -1,3 +1,4 @@
+```
 // 防止冒泡
 function stopPropagation(e) {
     e = e || window.event;
@@ -7,3 +8,4 @@ function stopPropagation(e) {
         e.cancelBubble = true; //IE阻止冒泡方法
     }
 }
+```
